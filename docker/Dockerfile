@@ -24,7 +24,8 @@ LABEL org.opencontainers.image.title="GroupDocs.Markdown.Mcp" \
       org.opencontainers.image.description="MCP server exposing GroupDocs.Markdown for .NET as AI-callable tools (ConvertToMarkdown, GetDocumentInfo) for Claude, Cursor, GitHub Copilot, and other MCP agents." \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.source="https://github.com/groupdocs-markdown/GroupDocs.Markdown.Mcp" \
-      org.opencontainers.image.url="https://www.nuget.org/packages/GroupDocs.Markdown.Mcp" \
+      org.opencontainers.image.url="https://products.groupdocs.com/markdown/mcp/" \
+      org.opencontainers.image.documentation="https://docs.groupdocs.com/markdown/mcp/" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="Aspose Pty Ltd"
 

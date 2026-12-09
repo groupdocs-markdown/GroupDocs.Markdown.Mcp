@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-markdown/markdown-net-mcp",
   "dockerHubImage": "groupdocs/markdown-net-mcp",
   "testsRepo": "groupdocs-markdown/GroupDocs.Markdown.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-markdown/GroupDocs.Markdown.Mcp",
+  "defaultBranch": "main",
   "command": "dnx",
   "args": ["GroupDocs.Markdown.Mcp", "--yes"],
   "env": {

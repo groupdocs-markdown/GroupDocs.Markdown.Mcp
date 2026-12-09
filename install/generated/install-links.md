@@ -1,4 +1,4 @@
-# Generated install links - GroupDocs Markdown MCP (source: install/config.json, version 26.9.0)
+# Generated install links - GroupDocs Markdown MCP (source: install/config.json, version 26.12.1)
 
 Do not edit by hand; run `pwsh install/generate-install-links.ps1`.
 

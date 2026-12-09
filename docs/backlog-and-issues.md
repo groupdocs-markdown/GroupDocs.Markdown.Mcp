@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Markdown MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.9.0):** `convert_to_markdown`, `get_document_info`.
+**Current surface (26.12.1):** `convert_to_markdown`, `get_document_info`.
 
 ---
 

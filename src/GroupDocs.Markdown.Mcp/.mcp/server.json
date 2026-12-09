@@ -1,14 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "description": "MCP server for GroupDocs.Markdown — convert documents to Markdown via AI agents.",
+  "title": "GroupDocs.Markdown MCP Server",
+  "websiteUrl": "https://products.groupdocs.com/markdown/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/groupdocs-markdown/GroupDocs.Markdown.Mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
   "name": "io.github.groupdocs-markdown/groupdocs-markdown-mcp",
-  "version": "26.9.0",
+  "version": "26.12.1",
   "packages": [
     {
       "registryType": "nuget",
       "registryBaseUrl": "https://api.nuget.org/v3/index.json",
       "identifier": "GroupDocs.Markdown.Mcp",
-      "version": "26.9.0",
+      "version": "26.12.1",
       "transport": {
         "type": "stdio"
       },
